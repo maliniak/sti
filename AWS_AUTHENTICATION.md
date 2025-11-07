@@ -14,29 +14,6 @@ Set the following environment variables in your terminal:
 
 ### Linux/macOS (bash/zsh)
 
-```bash
-export AWS_ACCESS_KEY_ID="your-access-key-id"
-export AWS_SECRET_ACCESS_KEY="your-secret-access-key"
-export AWS_DEFAULT_REGION="eu-west-1"
-```
-
-To make these persistent, add them to your shell profile (`~/.bashrc`, `~/.zshrc`, etc.):
-
-```bash
-echo 'export AWS_ACCESS_KEY_ID="XZY' >> ~/.zshrc
-echo 'export AWS_SECRET_ACCESS_KEY="XYA+lw"' >> ~/.zshrc
-echo 'export AWS_DEFAULT_REGION="eu-west-1"' >> ~/.zshrc
-source ~/.zshrc
-```
-
-### Windows (PowerShell)
-
-```powershell
-$env:AWS_ACCESS_KEY_ID="your-access-key-id"
-$env:AWS_SECRET_ACCESS_KEY="your-secret-access-key"
-$env:AWS_DEFAULT_REGION="eu-west-1"
-```
-
 For persistent configuration in PowerShell, add to your profile:
 
 ```powershell
