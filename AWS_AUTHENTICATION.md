@@ -23,8 +23,8 @@ export AWS_DEFAULT_REGION="eu-west-1"
 To make these persistent, add them to your shell profile (`~/.bashrc`, `~/.zshrc`, etc.):
 
 ```bash
-echo 'export AWS_ACCESS_KEY_ID="AKIARGND3VYD3SHYBUKT' >> ~/.zshrc
-echo 'export AWS_SECRET_ACCESS_KEY="ZG6RGWzMSaf9LDZ9U2t0vRGDZDZZ2L1M388Sg+lw"' >> ~/.zshrc
+echo 'export AWS_ACCESS_KEY_ID="XZY' >> ~/.zshrc
+echo 'export AWS_SECRET_ACCESS_KEY="XYA+lw"' >> ~/.zshrc
 echo 'export AWS_DEFAULT_REGION="eu-west-1"' >> ~/.zshrc
 source ~/.zshrc
 ```
