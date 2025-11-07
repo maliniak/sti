@@ -1,0 +1,17 @@
+{
+  "name": "sti-app",
+  "version": "1.0.0",
+  "description": "Simple Node.js app that displays client IP address",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
